@@ -19,9 +19,9 @@ The track is divided into **4 progressive modules** (totaling 59 courses/challen
 ### Module Breakdown
 
 * 🟡 **Foundation — Python, SQL, and Excel** (`25%` - 1/4 completed)
-  * [x] **01.** Python for Data: First Steps
-  * [ ] **02.** Python for Data: Functions, Data Structures, and Exceptions *(In Progress)*
-  * [ ] **03.** SQLite Online: Learning SQL Instructions
+  * [x] **01.** Working with Data: Fundamentals of Data Analysis
+  * [ ] **02.** Getting Started with Data: Learning Python *(In Progress)*
+  * [ ] **03.** SQL: Exploring queries and data manipulation
   * [ ] **04.** Excel: Mastering Spreadsheets
 
 * ⚪ **Level 1 — SQL, Power BI, Pandas, and Storytelling** (`0%` - 0/25 completed)
